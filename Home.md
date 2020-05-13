@@ -10,7 +10,7 @@ In order to convert the Spring Application to a Quarkus application, we will nee
     `-DprojectArtifactId=survey-quarkus-spring-service \`
     `-DclassName="com.redhat.appdevpractice.samples.survey.controller" \`
     `-Dextensions="spring-web,spring-di,spring-data-jpa,resteasy-jsonb, \`
-      jdbc-postgres,hibernate-orm,quarkus-agroal`
+      jdbc-postgres,hibernate-orm,quarkus-agroal, \`
     `-Dpath="/hello"`
 
 
