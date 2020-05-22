@@ -28,4 +28,5 @@ After migrating the AppDev Spring Rest Survey Group project, here are the overal
 * Use RestAssured instead of MockMVC for testing Controller
 * replace verify() with asserts()
 * Use @Inject and @InjectMock instead of @Mock and @InjectMocks
+* Guide used for tests: https://github.com/quarkusio/quarkus/tree/master/integration-tests/hibernate-orm-panache
 
