@@ -23,4 +23,5 @@ After migrating the AppDev Spring Rest Survey Group project, here are the overal
 * Add @QuarkusTest to each test class
 * Add @Transactional to each class as needed (Controller Tests, Service Tests, Repository Tests)
 * Use RestAssured instead of MockMVC for testing Controller
+* replace verify() with asserts()
 
