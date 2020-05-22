@@ -5,6 +5,9 @@ After migrating the AppDev Spring Rest Survey Group project, here are the overal
 **POM**
 - Add Quarkus dependencies and configs added to pom.xml, remove Spring dependencies
 
+**Properties file**
+* Add application.properties file
+
 **Controller**
 * Add @ApplicationScoped, @RestController, @RegisterRestClient to class
 * Add @Transactional to all request methods
