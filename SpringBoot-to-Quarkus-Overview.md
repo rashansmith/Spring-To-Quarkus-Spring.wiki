@@ -24,4 +24,5 @@ After migrating the AppDev Spring Rest Survey Group project, here are the overal
 * Add @Transactional to each class as needed (Controller Tests, Service Tests, Repository Tests)
 * Use RestAssured instead of MockMVC for testing Controller
 * replace verify() with asserts()
+* Use @Inject and @InjectMock instead of @Mock and @InjectMocks
 
