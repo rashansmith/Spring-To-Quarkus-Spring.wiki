@@ -1,0 +1,26 @@
+### Summary
+After migrating the AppDev Spring Rest Survey Group project, here are the overall changes needed:
+
+
+**POM**
+- Quarkus dependencies and configs added to pom.xml
+
+**Controller**
+* Add @ApplicationScoped, @RestController, @RegisterRestClient to class
+* Add @Transactional to all request methods
+
+**Repository**
+* Implement PanacheRepository instead of JpaRepository
+
+**Models**
+* Extend PanacheEntity
+
+**Services**
+* Add @ApplicationScoped to class
+* Add @Transactional to each method
+
+### TESTS
+* Add @QuarkusTest to each test class
+* Add @Transactional to each class as needed (Controller Tests, Service Tests, Repository Tests)
+* Use RestAssured instead of MockMVC for testing Controller
+
